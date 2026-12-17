@@ -74,21 +74,27 @@
           <h3>بيانات الحجز</h3>
 
           <div class="facts">
-            <div class="fact"><span>واتساب</span><span data-cfg="whatsapp" data-empty="هيتحدد قريبًا">هيتحدد قريبًا</span></div>
             <div class="fact"><span>سعر الحصة</span><span data-cfg="price" data-empty="هيتحدد قريبًا">هيتحدد قريبًا</span></div>
             <div class="fact"><span>مدة الحصة</span><span data-cfg="duration" data-empty="هيتحدد قريبًا">هيتحدد قريبًا</span></div>
             <div class="fact"><span>المنطقة</span><span data-cfg="area" data-empty="هيتحدد قريبًا">هيتحدد قريبًا</span></div>
             <div class="fact"><span>المواعيد</span><span data-cfg="schedule" data-empty="هيتحدد قريبًا">هيتحدد قريبًا</span></div>
           </div>
 
-          <div class="notice" id="contact-missing" style="margin-bottom:14px">
-            <p>رقم واتساب الحجز لسه مش متضاف. أول ما يتحدد هيظهر هنا، وهيبان زر واتساب في كل الصفحات.</p>
+          <div class="notice" id="form-missing" style="margin-bottom:14px" hidden>
+            <p>فورم الحجز لسه مش متظبط. هيظهر هنا أول ما يتظبط.</p>
           </div>
 
-          <a class="btn btn--wa btn--block js-wa-only" href="#" data-wa hidden>احجز على واتساب</a>
-          <p class="muted" style="margin-top:12px">لما تدوس، بيفتح واتساب برسالة جاهزة: اسم الطالب، الصف، والمادة.</p>
+          <a class="btn btn--primary btn--block" href="#" data-form>املأ بيانات الحجز</a>
+          <p class="muted" style="margin-top:12px">بتكتب الاسم ورقم الموبايل والصف والمادة، وإحنا بنكلمك على الرقم اللي تكتبه.</p>
         </div>
 
+      </div>
+
+      <div class="card" id="booking-form-card" style="margin-top:26px;padding:0;overflow:hidden">
+        <h3 style="padding:22px 22px 0">سيب بياناتك وهنكلمك</h3>
+        <p class="muted" style="padding:6px 22px 14px">املأ الخانات دي، وأول ما نشوفها بنكلمك على الرقم اللي تكتبه.</p>
+        <iframe id="booking-form" src="about:blank" title="فورم حجز حصة تحديد المستوى" loading="lazy" style="display:block;width:100%;height:1150px;border:0;background:#fff"></iframe>
+        <p class="muted" style="padding:12px 22px 22px">لو الفورم مش ظاهر عندك، <a href="#" data-form>افتحه في تاب جديد</a>.</p>
       </div>
     </div>
   </section>
