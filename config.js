@@ -13,5 +13,4 @@ window.SITE = {
   // نفس الفورم بس بشكل مدمج جوّه صفحة الحجز
   formEmbed: "https://docs.google.com/forms/d/e/1FAIpQLScUQMR3iWQPOv5ND9nLGf4fEA8BsZtPOea77jiNt7o3CmlGqQ/viewform?embedded=true&hl=ar",
 
-  // مفيش أسعار على الموقع. السعر بالاتفاق في المكالمة.
 };

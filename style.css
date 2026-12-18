@@ -1999,6 +1999,7 @@ html[data-theme="dark"] .btn--dark {
 html[data-theme="dark"] .quote {
   background: #0f1a2c;
   border-color: var(--line);
+  color: #cfc8ff;
 }
 
 html[data-theme="dark"] .teaser-img {
@@ -2134,4 +2135,45 @@ html[data-theme="dark"] .tabbar a[aria-current="page"] {
   display: inline-block;
   font-weight: 800;
   white-space: nowrap;
+}
+
+/* بلوك الهيرو الموجّه للأمهات */
+.mom-note {
+  margin-top: 18px;
+  max-width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 18px 20px 20px;
+  box-shadow: var(--shadow);
+}
+
+.mom-note .chip {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.mom-note p {
+  margin: 0;
+  font-size: 14.6px;
+  line-height: 1.85;
+  color: var(--ink-2);
+}
+
+.mom-note p + p {
+  margin-top: 6px;
+}
+
+.mom-note strong {
+  color: var(--violet-dark);
+  font-weight: 800;
+}
+
+html[data-theme="dark"] .mom-note {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+html[data-theme="dark"] .mom-note strong {
+  color: #b9adff;
 }
