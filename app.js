@@ -49,4 +49,39 @@
   // 6) السنة في الفوتر
   var y = document.getElementById("year");
   if (y) y.textContent = "٢٠٢٦";
+  // 7) تبديل الثيم (فاتح / ليلي) — الاختيار بيتحفظ في المتصفح
+  var root = document.documentElement;
+  function isDark() {
+    return root.getAttribute("data-theme") === "dark";
+  }
+  function paintThemeButtons() {
+    var dark = isDark();
+    var btns = document.querySelectorAll("[data-theme-toggle]");
+    for (var i = 0; i < btns.length; i++) {
+      var label = dark ? "الوضع النهاري" : "الوضع الليلي";
+      btns[i].setAttribute("aria-label", label);
+      btns[i].setAttribute("title", label);
+      btns[i].setAttribute("aria-pressed", dark ? "true" : "false");
+      var txt = btns[i].querySelector(".theme-label");
+      if (txt) txt.textContent = dark ? "نهاري" : "ليلي";
+    }
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? "#05070e" : "#f6f3ff");
+  }
+  function setTheme(mode) {
+    if (mode === "dark") root.setAttribute("data-theme", "dark");
+    else root.removeAttribute("data-theme");
+    try {
+      localStorage.setItem("wadeh-theme", mode);
+    } catch (e) {}
+    paintThemeButtons();
+  }
+  var toggles = document.querySelectorAll("[data-theme-toggle]");
+  for (var t = 0; t < toggles.length; t++) {
+    toggles[t].addEventListener("click", function () {
+      setTheme(isDark() ? "light" : "dark");
+    });
+  }
+  paintThemeButtons();
+
 })();
