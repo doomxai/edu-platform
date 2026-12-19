@@ -2177,3 +2177,156 @@ html[data-theme="dark"] .mom-note {
 html[data-theme="dark"] .mom-note strong {
   color: #b9adff;
 }
+
+/* ---------- مكتبة الدروس + تضمين يوتيوب ---------- */
+.lib-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0 18px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.lib-crumbs a {
+  color: var(--violet-dark);
+  text-decoration: none;
+}
+
+.lib-crumbs a:hover {
+  text-decoration: underline;
+}
+
+.lib-sep {
+  opacity: 0.7;
+}
+
+.lib-here {
+  color: var(--ink);
+}
+
+.lib-panel {
+  margin-top: 6px;
+}
+
+.lib-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.lib-card h3 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.lib-card p {
+  margin: 0;
+}
+
+a.lib-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.lib-card.is-soon {
+  opacity: 0.62;
+}
+
+.lib-meta {
+  margin-top: auto;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--violet-dark);
+}
+
+.lib-meta.is-soon {
+  color: var(--muted);
+}
+
+.lib-empty {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.lesson-card .lesson-letter {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: var(--violet-soft);
+  color: var(--violet-dark);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.lesson-strip h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.lesson-chip {
+  text-decoration: none;
+}
+
+.lesson-chip.is-current {
+  background: var(--violet);
+  color: #fff;
+}
+
+.yt-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #000;
+}
+
+.yt-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.yt-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  padding: 22px;
+  background: var(--violet-soft);
+  color: var(--ink);
+}
+
+.yt-soon strong {
+  font-size: 17px;
+}
+
+.lib-card {
+  align-items: flex-start;
+}
+
+.lib-card .chip {
+  align-self: flex-start;
+}
+
+.lesson-card {
+  text-align: right;
+}
+
+.lesson-card h3,
+.lesson-card p,
+.lesson-card .lib-meta {
+  align-self: flex-start;
+}

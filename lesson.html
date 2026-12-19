@@ -69,71 +69,51 @@
 
   <section class="section">
     <div class="wrap">
-      <div class="hero-card">
-        <div class="chips">
-          <span class="chip chip--teal">فيديوهين</span>
-          <span class="chip">ابتدائي + إعدادي</span>
-          <span class="chip chip--coral">عينة قصيرة من كل درس</span>
-        </div>
-        <h1>شكل الدرس عندنا</h1>
-        <p class="lead">درس من الابتدائي ودرس من الإعدادي، بنفس القالب بالظبط: عنوان، تعريف، أمثلة، وتمرين في الآخر، ومع كل درس ورقة تدريب. الفيديو اللي تحت عينة قصيرة من الدرس الكامل (من ٩٠ ثانية لـ ٣ دقايق).</p>
-      </div>
+      <nav class="lib-crumbs" id="lesson-crumbs" aria-label="مسار الدرس">
+        <a href="lessons.html#lib">المكتبة</a>
+        <span class="lib-sep" aria-hidden="true">‹</span>
+        <a href="lessons.html#lib/primary">ابتدائي</a>
+        <span class="lib-sep" aria-hidden="true">‹</span>
+        <a href="lessons.html#lib/primary/p1">أولى ابتدائي</a>
+        <span class="lib-sep" aria-hidden="true">‹</span>
+        <a href="lessons.html#lib/primary/p1/arabic">لغة عربية</a>
+        <span class="lib-sep" aria-hidden="true">‹</span>
+        <span class="lib-here">اللام الشمسية والقمرية</span>
+      </nav>
 
-      <article class="lesson-block" id="lesson-1">
-        <span class="lesson-tag">فيديو ١</span>
-        <h2 style="margin-top:12px">اللام الشمسية والقمرية</h2>
-        <p class="muted">الصف الأول الابتدائي · عربي · عينة ٣٢ ثانية</p>
-        <div class="lesson-grid" style="margin-top:18px">
+      <div id="lesson-body">
+        <div class="hero-card">
+          <div class="chips">
+            <span class="chip chip--teal">أولى ابتدائي</span>
+            <span class="chip">لغة عربية</span>
+            <span class="chip chip--coral">فيديو من قناة واضح</span>
+          </div>
+          <h1>اللام الشمسية والقمرية</h1>
+          <p class="lead">القمرية اللام بتتنطق، والشمسية اللام مش بتتنطق والحرف بعدها متشدد.</p>
+        </div>
+
+        <div class="lesson-grid" style="margin-top:22px">
           <div class="phone">
-            <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="درس نموذجي: اللام الشمسية والقمرية">
-              <source src="lesson-sample.mp4" type="video/mp4">
-              متصفحك مش بيدعم تشغيل الفيديو. <a href="lesson-sample.mp4">حمّل الفيديو</a>.
-            </video>
+            <div class="yt-frame">
+              <iframe src="https://www.youtube.com/embed/VHus2bUN824?rel=0" title="اللام الشمسية والقمرية" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
           </div>
           <div>
-            <h3>إيه اللي في الدرس؟</h3>
+            <h2 style="margin-top:0">إيه اللي في الدرس؟</h2>
             <ul>
               <li>الفرق في سطر واحد: <strong>القمرية</strong> اللام بتتنطق، و<strong>الشمسية</strong> اللام مش بتتنطق والحرف بعدها متشدد.</li>
               <li>٣ كلمات قمرية (القمر، الكتاب، العلم) و٣ كلمات شمسية (الشمس، النور، الرمان).</li>
               <li>تمرين في الآخر: «الرمان شمسية ولا قمرية؟» مع سبب الإجابة، مش الإجابة وبس.</li>
-              <li>ورقة تدريب على نفس الدرس، ومعاها نموذج إجابة للأم أو المدرس.</li>
+              <li>الفيديو متضمّن من يوتيوب، فالمشاهدة بتتحسب على القناة.</li>
             </ul>
             <div class="card card--yellow" style="margin-top:18px">
-              <h3>ورقة الطالب + نموذج الإجابة</h3>
-              <p>صفحتين في ملف واحد، جاهزين للطباعة.</p>
+              <h3>ورقة التدريب</h3>
+              <p>ورقة تدريب اللام الشمسية والقمرية — جاهزة للطباعة.</p>
               <a class="btn btn--dark" href="worksheet-lam.pdf" download>حمّل ورقة التدريب</a>
             </div>
           </div>
         </div>
-      </article>
-
-      <article class="lesson-block" id="lesson-2">
-        <span class="lesson-tag">فيديو ٢</span>
-        <h2 style="margin-top:12px">حل معادلة من الدرجة الأولى</h2>
-        <p class="muted">أولى إعدادي · رياضيات (جبر) · عينة ٥٥ ثانية</p>
-        <div class="lesson-grid" style="margin-top:18px">
-          <div class="phone">
-            <video controls playsinline preload="metadata" poster="poster-2.jpg" aria-label="درس نموذجي: حل معادلة من الدرجة الأولى">
-              <source src="lesson-sample-2.mp4" type="video/mp4">
-              متصفحك مش بيدعم تشغيل الفيديو. <a href="lesson-sample-2.mp4">حمّل الفيديو</a>.
-            </video>
-          </div>
-          <div>
-            <h3>إيه اللي في الدرس؟</h3>
-            <ul>
-              <li>الفكرة في سطر: المعادلة زي الميزان، اللي تعمله في ناحية اعمله في التانية.</li>
-              <li>مثال محلول خطوة بخطوة: <span class="eqx">٢س + ٥ = ١٣</span>، بعدها <span class="eqx">٢س = ٨</span>، وأخيرًا <span class="eqx">س = ٤</span>.</li>
-              <li>التحقق من الحل في الآخر، عشان الطالب يتعلم يراجع نفسه.</li>
-              <li>تمرين في الآخر: <span class="eqx">٣س − ٧ = ٨</span>، والإجابة في ورقة التدريب مش في الفيديو.</li>
-            </ul>
-            <div class="card card--yellow" style="margin-top:18px">
-              <h3>ورقة الطالب + نموذج الإجابة</h3>
-              <p>٤ تمارين + تحدي، وصفحة تانية بنموذج الإجابة وملاحظة للتصحيح.</p>
-              <a class="btn btn--dark" href="worksheet-equation.pdf" download>حمّل ورقة التدريب</a>
-            </div>
-          </div>
-        </div>
-      </article>
+      </div>
     </div>
   </section>
 
@@ -227,6 +207,8 @@
   احجز حصة
 </a>
 
+<script src="data.js"></script>
+<script src="library.js"></script>
 <script src="config.js"></script>
 <script src="app.js"></script>
 </body>
