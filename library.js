@@ -34,9 +34,13 @@
     return null;
   }
 
+  function visibleLessons(subject) {
+    return (subject.lessons || []).filter(function (l) { return !l.hidden; });
+  }
+
   function liveLessons(subject) {
     var n = 0;
-    (subject.lessons || []).forEach(function (l) { if (l.yt) n++; });
+    visibleLessons(subject).forEach(function (l) { if (l.yt) n++; });
     return n;
   }
   function gradeLessonCount(grade) {
@@ -97,10 +101,11 @@
   }
 
   function lessonCards(stage, grade, subject) {
-    if (!subject.lessons.length) {
+    var list = visibleLessons(subject);
+    if (!list.length) {
       return '<p class="lib-empty">مفيش دروس منشورة في المادة دي لسه.</p>';
     }
-    return subject.lessons.map(function (l) {
+    return list.map(function (l) {
       var inner =
         '<span class="lesson-letter" aria-hidden="true">' + esc(l.letter || "•") + "</span>" +
         "<h3>" + esc(l.title) + "</h3>" +
@@ -166,7 +171,7 @@
         for (var k = 0; k < (g.subjects || []).length; k++) {
           var s = g.subjects[k];
           var l = findLesson(s, id);
-          if (l) return { stage: st, grade: g, subject: s, lesson: l };
+          if (l && !l.hidden) return { stage: st, grade: g, subject: s, lesson: l };
         }
       }
     }
@@ -216,7 +221,7 @@
       ? '<a class="btn btn--ghost btn--sm" href="' + YT_WATCH + esc(l.yt) + '" target="_blank" rel="noopener">افتح الدرس على يوتيوب</a>'
       : "";
 
-    var siblings = (s.lessons || []).filter(function (x) { return x.yt; }).map(function (x) {
+    var siblings = visibleLessons(s).filter(function (x) { return x.yt; }).map(function (x) {
       var cur = x.id === l.id ? " is-current" : "";
       return '<a class="chip lesson-chip' + cur + '" href="lesson.html?l=' + encodeURIComponent(x.id) + '">' +
         esc(x.letter ? x.letter + " · " : "") + esc(x.title) + "</a>";

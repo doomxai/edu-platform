@@ -1,5 +1,39 @@
 /* =============================================================
    مكتبة الدروس — المرحلة ← الصف ← المادة ← الدرس.
+   الفيديو مش مستضاف على الموقع: كل درس بيتعرض بتضمين من يوتيوب.
+   ============================================================= */
+
+/* ===== المكان الوحيد اللي بيتغيّر لما لينكات الفيديوهات تتغير =====
+   كل سطر: معرّف الدرس في المكتبة : معرّف الفيديو على يوتيوب (اللي بعد v=).
+   لو درس اتعاد رفعه على يوتيوب، غيّر رقمه هنا وبس — مش محتاج تلمس حاجة تانية.
+   درس لسه من غير فيديو: سيب معرّفه برة القايمة دي، وحط hidden: true في بياناته
+   أو سيب yt فاضي وحط soon: true. */
+window.YT_IDS = {
+  "ba": "-5f7vUXqPyk",
+  "ta": "9M89VE89q4Q",
+  "haa-khaa": "a8uT1yqyXD4",
+  "kha": "mXdbtOsP1t4",
+  "dal": "RiozIdMesMQ",
+  "dhal": "8PCswWKKtlc",
+  "ra": "oC-b3c2VC94",
+  "zay": "HflHJ9M_nfM",
+  "shin": "VBYUwArhav0",
+  "taa": "odO68mgCehU",
+  "zaa": "ZqBxWc40gD4",
+  "ain": "VYGoum3vYN0",
+  "qaf": "el0xEU8EDgU",
+  "kaf": "YlJnpiEf9bM",
+  "lam": "XyfM_O13FLc",
+  "lam-shamsiya": "VHus2bUN824",
+  "mim": "6w87JpcZt9U",
+  "nun": "9vXXNFtOQ8k",
+  "ha": "c0f904TydJ8",
+  "waw": "zEq3CBQIh3U",
+  "ya": "q58ARX8SNRY",
+};
+
+/* =============================================================
+   مكتبة الدروس — المرحلة ← الصف ← المادة ← الدرس.
    كل درس ليه معرّف فيديو يوتيوب (yt) من قناة واضح، والفيديو
    بيتعرض على الموقع بتضمين من يوتيوب (مفيش فيديو مستضاف هنا).
    لو الدرس لسه من غير فيديو، سيب yt فاضي وحط soon: true.
@@ -26,26 +60,25 @@ window.CURRICULUM = {
               name: "لغة عربية",
               desc: "دروس الحروف: صوت الحرف وشكله في أول ووسط وآخر الكلمة.",
               lessons: [
-                { id: "ba", letter: "ب", title: "حرف الباء", yt: "-5f7vUXqPyk" },
-                { id: "ta", letter: "ت", title: "حرف التاء", yt: "9M89VE89q4Q" },
-                { id: "haa-khaa", letter: "ح خ", title: "الحاء والخاء", yt: "a8uT1yqyXD4", note: "درس واحد للحرفين مع بعض." },
-                { id: "kha", letter: "خ", title: "حرف الخاء", yt: "mXdbtOsP1t4" },
-                { id: "dal", letter: "د", title: "حرف الدال", yt: "RiozIdMesMQ" },
-                { id: "dhal", letter: "ذ", title: "حرف الذال", yt: "8PCswWKKtlc" },
-                { id: "ra", letter: "ر", title: "حرف الراء", yt: "oC-b3c2VC94" },
-                { id: "zay", letter: "ز", title: "حرف الزاي", yt: "HflHJ9M_nfM" },
-                { id: "shin", letter: "ش", title: "حرف الشين", yt: "VBYUwArhav0" },
-                { id: "taa", letter: "ط", title: "حرف الطاء", yt: "odO68mgCehU" },
-                { id: "zaa", letter: "ظ", title: "حرف الظاء", yt: "ZqBxWc40gD4" },
-                { id: "ain", letter: "ع", title: "حرف العين", yt: "VYGoum3vYN0" },
-                { id: "qaf", letter: "ق", title: "حرف القاف", yt: "el0xEU8EDgU" },
-                { id: "kaf", letter: "ك", title: "حرف الكاف", yt: "YlJnpiEf9bM" },
-                { id: "lam", letter: "ل", title: "حرف اللام", yt: "XyfM_O13FLc" },
+                { id: "ba", letter: "ب", title: "حرف الباء" },
+                { id: "ta", letter: "ت", title: "حرف التاء" },
+                { id: "haa-khaa", letter: "ح خ", title: "الحاء والخاء", note: "درس واحد للحرفين مع بعض." },
+                { id: "kha", letter: "خ", title: "حرف الخاء" },
+                { id: "dal", letter: "د", title: "حرف الدال" },
+                { id: "dhal", letter: "ذ", title: "حرف الذال" },
+                { id: "ra", letter: "ر", title: "حرف الراء" },
+                { id: "zay", letter: "ز", title: "حرف الزاي" },
+                { id: "shin", letter: "ش", title: "حرف الشين" },
+                { id: "taa", letter: "ط", title: "حرف الطاء" },
+                { id: "zaa", letter: "ظ", title: "حرف الظاء" },
+                { id: "ain", letter: "ع", title: "حرف العين" },
+                { id: "qaf", letter: "ق", title: "حرف القاف" },
+                { id: "kaf", letter: "ك", title: "حرف الكاف" },
+                { id: "lam", letter: "ل", title: "حرف اللام" },
                 {
                   id: "lam-shamsiya",
                   letter: "ال",
                   title: "اللام الشمسية والقمرية",
-                  yt: "VHus2bUN824",
                   desc: "القمرية اللام بتتنطق، والشمسية اللام مش بتتنطق والحرف بعدها متشدد.",
                   points: [
                     "الفرق في سطر واحد: <strong>القمرية</strong> اللام بتتنطق، و<strong>الشمسية</strong> اللام مش بتتنطق والحرف بعدها متشدد.",
@@ -54,11 +87,11 @@ window.CURRICULUM = {
                   ],
                   worksheet: { href: "worksheet-lam.pdf", title: "ورقة تدريب اللام الشمسية والقمرية" }
                 },
-                { id: "mim", letter: "م", title: "حرف الميم", yt: "6w87JpcZt9U" },
-                { id: "nun", letter: "ن", title: "حرف النون", yt: "9vXXNFtOQ8k" },
-                { id: "ha", letter: "ه", title: "حرف الهاء", yt: "c0f904TydJ8" },
-                { id: "waw", letter: "و", title: "حرف الواو", yt: "zEq3CBQIh3U" },
-                { id: "ya", letter: "ي", title: "حرف الياء", yt: "q58ARX8SNRY" }
+                { id: "mim", letter: "م", title: "حرف الميم" },
+                { id: "nun", letter: "ن", title: "حرف النون" },
+                { id: "ha", letter: "ه", title: "حرف الهاء" },
+                { id: "waw", letter: "و", title: "حرف الواو" },
+                { id: "ya", letter: "ي", title: "حرف الياء" }
               ]
             },
             { id: "english", name: "لغة إنجليزية", desc: "الحروف والأصوات والكلمات الأولى.", lessons: [] },
@@ -91,9 +124,9 @@ window.CURRICULUM = {
               lessons: [
                 {
                   id: "equation",
+                  hidden: true,
                   letter: "س",
                   title: "حل معادلة من الدرجة الأولى",
-                  yt: "",
                   soon: true,
                   desc: "المعادلة زي الميزان، اللي تعمله في ناحية اعمله في التانية.",
                   points: [
@@ -127,3 +160,17 @@ window.CURRICULUM = {
     }
   ]
 };
+
+/* ===== ربط المعرّفات بالدروس ===== */
+(function () {
+  var IDS = window.YT_IDS || {};
+  (window.CURRICULUM.stages || []).forEach(function (st) {
+    (st.grades || []).forEach(function (g) {
+      (g.subjects || []).forEach(function (s) {
+        (s.lessons || []).forEach(function (l) {
+          l.yt = l.yt || IDS[l.id] || "";
+        });
+      });
+    });
+  });
+})();
