@@ -7,37 +7,22 @@
    كل سطر: معرّف الدرس في المكتبة : معرّف الفيديو على يوتيوب (اللي بعد v=).
    لو درس اتعاد رفعه على يوتيوب، غيّر رقمه هنا وبس — مش محتاج تلمس حاجة تانية.
    درس لسه من غير فيديو: سيب معرّفه برة القايمة دي، وحط hidden: true في بياناته
-   أو سيب yt فاضي وحط soon: true. */
+   (أو soon: true لو عايزه يظهر «قريبًا»). */
 window.YT_IDS = {
+  "alef": "x_BW3XOsfgg",
   "ba": "-5f7vUXqPyk",
   "ta": "9M89VE89q4Q",
-  "haa-khaa": "a8uT1yqyXD4",
+  "haa": "C5-2x-BU4E8",
+  "jeem": "ZAyfTrQpJLo",
   "kha": "mXdbtOsP1t4",
   "dal": "RiozIdMesMQ",
-  "dhal": "8PCswWKKtlc",
-  "ra": "oC-b3c2VC94",
-  "zay": "HflHJ9M_nfM",
-  "shin": "VBYUwArhav0",
-  "taa": "odO68mgCehU",
-  "zaa": "ZqBxWc40gD4",
-  "ain": "VYGoum3vYN0",
-  "qaf": "el0xEU8EDgU",
-  "kaf": "YlJnpiEf9bM",
-  "lam": "XyfM_O13FLc",
-  "lam-shamsiya": "VHus2bUN824",
+  "ra": "ThvWpQ3_Vzk",
+  "sin": "c4XZP0Ta6mQ",
+  "lam": "mibDERZnZ4Y",
   "mim": "6w87JpcZt9U",
-  "nun": "9vXXNFtOQ8k",
-  "ha": "c0f904TydJ8",
-  "waw": "zEq3CBQIh3U",
-  "ya": "q58ARX8SNRY",
+  "nun": "OGClwdRRIjI"
 };
 
-/* =============================================================
-   مكتبة الدروس — المرحلة ← الصف ← المادة ← الدرس.
-   كل درس ليه معرّف فيديو يوتيوب (yt) من قناة واضح، والفيديو
-   بيتعرض على الموقع بتضمين من يوتيوب (مفيش فيديو مستضاف هنا).
-   لو الدرس لسه من غير فيديو، سيب yt فاضي وحط soon: true.
-   ============================================================= */
 window.CURRICULUM = {
   channel: {
     id: "UChGB7nbVuyEMvrF6lQS8r2Q",
@@ -60,21 +45,24 @@ window.CURRICULUM = {
               name: "لغة عربية",
               desc: "دروس الحروف: صوت الحرف وشكله في أول ووسط وآخر الكلمة.",
               lessons: [
+                { id: "alef", letter: "أ", title: "حرف الألف" },
                 { id: "ba", letter: "ب", title: "حرف الباء" },
                 { id: "ta", letter: "ت", title: "حرف التاء" },
-                { id: "haa-khaa", hidden: true, letter: "ح خ", title: "الحاء والخاء", note: "درس واحد للحرفين مع بعض." },
+                { id: "haa", letter: "ح", title: "حرف الحاء" },
+                { id: "jeem", letter: "ج", title: "حرف الجيم" },
                 { id: "kha", letter: "خ", title: "حرف الخاء" },
                 { id: "dal", letter: "د", title: "حرف الدال" },
-                { id: "dhal", hidden: true, letter: "ذ", title: "حرف الذال" },
-                { id: "ra", hidden: true, letter: "ر", title: "حرف الراء" },
-                { id: "zay", hidden: true, letter: "ز", title: "حرف الزاي" },
-                { id: "shin", hidden: true, letter: "ش", title: "حرف الشين" },
-                { id: "taa", hidden: true, letter: "ط", title: "حرف الطاء" },
-                { id: "zaa", hidden: true, letter: "ظ", title: "حرف الظاء" },
-                { id: "ain", hidden: true, letter: "ع", title: "حرف العين" },
-                { id: "qaf", hidden: true, letter: "ق", title: "حرف القاف" },
-                { id: "kaf", hidden: true, letter: "ك", title: "حرف الكاف" },
-                { id: "lam", hidden: true, letter: "ل", title: "حرف اللام" },
+                { id: "dhal", letter: "ذ", title: "حرف الذال", hidden: true },
+                { id: "ra", letter: "ر", title: "حرف الراء" },
+                { id: "zay", letter: "ز", title: "حرف الزاي", hidden: true },
+                { id: "sin", letter: "س", title: "حرف السين" },
+                { id: "shin", letter: "ش", title: "حرف الشين", hidden: true },
+                { id: "taa", letter: "ط", title: "حرف الطاء", hidden: true },
+                { id: "zaa", letter: "ظ", title: "حرف الظاء", hidden: true },
+                { id: "ain", letter: "ع", title: "حرف العين", hidden: true },
+                { id: "qaf", letter: "ق", title: "حرف القاف", hidden: true },
+                { id: "kaf", letter: "ك", title: "حرف الكاف", hidden: true },
+                { id: "lam", letter: "ل", title: "حرف اللام" },
                 {
                   id: "lam-shamsiya",
                   hidden: true,
@@ -89,10 +77,11 @@ window.CURRICULUM = {
                   worksheet: { href: "worksheet-lam.pdf", title: "ورقة تدريب اللام الشمسية والقمرية" }
                 },
                 { id: "mim", letter: "م", title: "حرف الميم" },
-                { id: "nun", hidden: true, letter: "ن", title: "حرف النون" },
-                { id: "ha", hidden: true, letter: "ه", title: "حرف الهاء" },
-                { id: "waw", hidden: true, letter: "و", title: "حرف الواو" },
-                { id: "ya", hidden: true, letter: "ي", title: "حرف الياء" }
+                { id: "nun", letter: "ن", title: "حرف النون" },
+                { id: "ha", letter: "ه", title: "حرف الهاء", hidden: true },
+                { id: "waw", letter: "و", title: "حرف الواو", hidden: true },
+                { id: "ya", letter: "ي", title: "حرف الياء", hidden: true },
+                { id: "haa-khaa", letter: "ح خ", title: "الحاء والخاء", hidden: true, note: "درس واحد للحرفين مع بعض — اتشال بعد ما نزل درس لكل حرف لوحده." }
               ]
             },
             { id: "english", name: "لغة إنجليزية", desc: "الحروف والأصوات والكلمات الأولى.", lessons: [] },
